@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Notes Viewer – bujji</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Study Notes Viewer</h1>
+      <p>
+        Browse through scanned study notes for your course. Use the buttons below to
+        switch between Part 1 and Part 2, and the navigation buttons to move
+        through individual pages. All pages are optimized for readability on
+        desktop and mobile.
+      </p>
+    </header>
+    <nav class="parts-nav">
+      <button id="btn-part1" class="active">Part 1</button>
+      <button id="btn-part2">Part 2</button>
+    </nav>
+    <main>
+      <div id="viewer">
+        <img id="page-image" src="images/part1/page-01.png" alt="Page 1" />
+        <div class="controls">
+          <button id="prev-page">Previous</button>
+          <span id="page-info">1 / 60</span>
+          <button id="next-page">Next</button>
+        </div>
+        <!-- Thumbnail navigation -->
+        <div class="thumbnails" id="thumbnails"></div>
+        <!-- Annotation area -->
+        <div class="annotation">
+          <label for="annotation-input">Notes for this page:</label>
+          <textarea
+            id="annotation-input"
+            rows="4"
+            placeholder="Write your notes for this page here..."
+          ></textarea>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
